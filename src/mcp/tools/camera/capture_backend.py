@@ -15,7 +15,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
-from src.logging import get_logger
+from src.log import get_logger
 from src.utils.config_manager import get_config
 
 logger = get_logger()

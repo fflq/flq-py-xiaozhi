@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from collections.abc import Callable
 
-from src.logging import get_logger
+from src.log import get_logger
 from src.mcp.tooling import McpTool, Property, PropertyList, PropertyType
 
 from .killer import kill_application as _kill_application

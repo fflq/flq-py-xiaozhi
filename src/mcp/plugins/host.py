@@ -8,7 +8,7 @@ from __future__ import annotations
 from collections.abc import Callable, Sequence
 from typing import Any
 
-from src.logging import get_logger
+from src.log import get_logger
 from src.mcp.tooling import McpTool, Property, PropertyList, PropertyType
 
 logger = get_logger()

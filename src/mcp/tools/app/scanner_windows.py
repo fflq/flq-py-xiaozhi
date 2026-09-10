@@ -9,7 +9,7 @@ import platform
 import subprocess
 from typing import Dict, List, Optional
 
-from src.logging import get_logger
+from src.log import get_logger
 
 logger = get_logger()
 

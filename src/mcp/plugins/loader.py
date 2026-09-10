@@ -13,7 +13,7 @@ from pathlib import Path
 from typing import Any
 
 from src.constants.system import SystemConstants
-from src.logging import get_logger
+from src.log import get_logger
 from src.mcp.plugins.host import DEFAULT_ALLOW_GET, McpHost
 from src.utils.resource_finder import get_user_data_dir
 

@@ -8,7 +8,7 @@ from collections.abc import Callable
 import numpy as np
 import sounddevice as sd
 
-from src.logging import get_logger
+from src.log import get_logger
 from src.utils.audio_device import DeviceConfig
 from src.utils.audio_utils import ALSAErrorSuppressor
 

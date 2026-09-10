@@ -12,7 +12,7 @@ import opuslib  # noqa: E402
 import opuslib.api.decoder as decoder_api  # noqa: E402
 import opuslib.api.encoder as encoder_api  # noqa: E402
 
-from src.logging import get_logger  # noqa: E402
+from src.log import get_logger  # noqa: E402
 
 logger = get_logger()
 

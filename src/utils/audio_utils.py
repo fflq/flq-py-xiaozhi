@@ -7,7 +7,7 @@ from typing import Any
 import numpy as np
 import sounddevice as sd
 
-from src.logging import get_logger
+from src.log import get_logger
 
 logger = get_logger()
 

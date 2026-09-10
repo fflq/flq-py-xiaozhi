@@ -6,7 +6,7 @@ import ssl
 import websockets
 
 from src.constants.constants import AudioConfig
-from src.logging import get_logger
+from src.log import get_logger
 from src.protocols.protocol import Protocol
 from src.utils.config_manager import get_config
 

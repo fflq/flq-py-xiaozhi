@@ -7,7 +7,7 @@ from typing import TYPE_CHECKING, Callable, Optional
 
 import aiohttp
 
-from src.logging import get_logger
+from src.log import get_logger
 
 if TYPE_CHECKING:
     from src.activation.identity import DeviceIdentity

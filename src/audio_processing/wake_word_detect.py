@@ -7,7 +7,7 @@ from typing import Callable, Optional
 import numpy as np
 
 from src.constants.constants import AudioConfig
-from src.logging import get_logger
+from src.log import get_logger
 from src.utils.config_manager import ConfigManager, get_config
 from src.utils.resource_finder import get_app_root, get_user_keywords_path
 

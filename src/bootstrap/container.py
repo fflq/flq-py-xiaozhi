@@ -17,7 +17,7 @@ from src.core.protocol_manager import ProtocolManager
 from src.core.resource_pool import ResourcePool
 from src.core.state_manager import StateManager
 from src.core.task_manager import TaskManager
-from src.logging import get_logger
+from src.log import get_logger
 from src.plugins.manager import PluginManager
 from src.utils.config_manager import get_config
 

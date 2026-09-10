@@ -10,7 +10,7 @@ import socket
 import threading
 import time
 
-from src.logging import get_logger
+from src.log import get_logger
 from src.protocols.mqtt_crypto import (
     aes_ctr_decrypt,
     aes_ctr_encrypt,

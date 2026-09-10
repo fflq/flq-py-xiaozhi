@@ -318,7 +318,7 @@ def apply_path_overrides_from_config(
 
 def _log_migration(kind: str, src: Path, dst: Path, r: dict) -> None:
     try:
-        from src.logging import get_logger
+        from src.log import get_logger
 
         get_logger().info(
             "路径迁移 %s: %s -> %s (copied=%s, ok=%s)",

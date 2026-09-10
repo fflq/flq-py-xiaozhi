@@ -8,7 +8,7 @@ import json
 import httpx
 from openai import OpenAI
 
-from src.logging import get_logger
+from src.log import get_logger
 from src.utils.config_manager import get_config
 
 from .base_camera import BaseCamera

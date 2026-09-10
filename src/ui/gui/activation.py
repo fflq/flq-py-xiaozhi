@@ -9,7 +9,7 @@ from PySide6.QtCore import QObject, QTimer, QUrl, Signal, Slot
 from PySide6.QtGui import QGuiApplication
 from PySide6.QtQml import QQmlApplicationEngine
 
-from src.logging import get_logger
+from src.log import get_logger
 from src.ui.gui.models import ActivationModel
 from src.ui.shared.activation import BaseActivation
 

@@ -5,7 +5,7 @@ from __future__ import annotations
 import time
 from pathlib import Path
 
-from src.logging import get_logger
+from src.log import get_logger
 
 from .cache import MusicCache
 from .metadata import MUTAGEN_AVAILABLE, MusicMetadata

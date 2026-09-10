@@ -8,7 +8,7 @@ from PySide6.QtCore import QObject
 from PySide6.QtGui import QIcon
 from PySide6.QtWidgets import QApplication, QMenu, QSystemTrayIcon
 
-from src.logging import get_logger
+from src.log import get_logger
 from src.utils.resource_finder import get_assets_dir
 
 logger = get_logger()

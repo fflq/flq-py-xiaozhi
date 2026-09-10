@@ -8,7 +8,7 @@ from collections import defaultdict
 from collections.abc import Awaitable, Callable
 from typing import Any
 
-from src.logging import get_logger
+from src.log import get_logger
 
 logger = get_logger()
 

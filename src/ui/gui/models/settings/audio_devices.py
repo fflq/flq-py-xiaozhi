@@ -9,7 +9,7 @@ import numpy as np
 import sounddevice as sd
 from PySide6.QtCore import Slot
 
-from src.logging import get_logger
+from src.log import get_logger
 
 logger = get_logger()
 

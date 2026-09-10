@@ -16,7 +16,7 @@ import numpy as np
 
 from src.audio_codecs.music_decoder import MusicDecoder, is_http_url
 from src.constants.constants import AudioConfig
-from src.logging import get_logger
+from src.log import get_logger
 
 if TYPE_CHECKING:
     from src.audio_codecs.audio_codec import AudioCodec

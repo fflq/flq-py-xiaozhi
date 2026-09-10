@@ -8,7 +8,7 @@ from __future__ import annotations
 import platform
 import shutil
 
-from src.logging import get_logger
+from src.log import get_logger
 
 from .backend import VolumeBackend
 

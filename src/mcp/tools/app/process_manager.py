@@ -8,7 +8,7 @@ import sys
 
 import psutil
 
-from src.logging import get_logger
+from src.log import get_logger
 
 from .utils import AppMatcher
 

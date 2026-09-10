@@ -4,7 +4,7 @@ from PySide6.QtCore import QObject, Slot
 
 from src.core.event_bus import EventBus, Events
 from src.core.task_manager import TaskManager
-from src.logging import get_logger
+from src.log import get_logger
 from src.ui.gui.main_controller import MainWindowController
 from src.ui.gui.qml_host import QmlAppHost
 from src.ui.gui.services import TrayService

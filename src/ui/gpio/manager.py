@@ -5,7 +5,7 @@ import asyncio
 from typing import TYPE_CHECKING, Optional
 
 from src.core.event_bus import EventBus, Events
-from src.logging import get_logger
+from src.log import get_logger
 
 from .input import GPIOInput
 

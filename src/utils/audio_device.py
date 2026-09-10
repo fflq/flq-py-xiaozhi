@@ -9,7 +9,7 @@
 from dataclasses import dataclass
 
 from src.constants.constants import AudioConfig
-from src.logging import get_logger
+from src.log import get_logger
 from src.utils.audio_utils import find_device_by_name, select_audio_device
 from src.utils.config_manager import ConfigManager
 

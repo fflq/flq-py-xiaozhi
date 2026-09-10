@@ -3,7 +3,7 @@
 from PySide6.QtCore import Slot
 
 from src.audio_processing.keyword_converters import convert_wake_word
-from src.logging import get_logger
+from src.log import get_logger
 
 logger = get_logger()
 

@@ -5,7 +5,7 @@ Base camera implementation.
 from abc import ABC, abstractmethod
 from typing import Any
 
-from src.logging import get_logger
+from src.log import get_logger
 from src.utils.config_manager import get_config
 
 from .capture_backend import capture_jpeg, load_capture_config

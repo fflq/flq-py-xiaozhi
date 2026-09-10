@@ -1449,8 +1449,8 @@ def test_settings_run_worker_emits_test_complete_on_exception():
 def test_no_config_or_logging_get_instance_api():
     """配置/日志不再暴露 get_instance 懒单例."""
     from src.utils import config_manager as cm
-    from src.logging import log_config as lc
-    import src.logging as logging_pkg
+    from src.log import log_config as lc
+    import src.log as logging_pkg
 
     assert not hasattr(cm.ConfigManager, "get_instance")
     assert not hasattr(cm.ConfigManager, "reset_instance")

@@ -6,7 +6,7 @@ import uuid
 from datetime import datetime, timezone
 from typing import Any, Dict
 
-from src.logging import get_logger
+from src.log import get_logger
 from src.utils.resource_finder import (
     get_config_dir,
     get_user_data_dir,

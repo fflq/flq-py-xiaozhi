@@ -1,6 +1,6 @@
 """音乐相关配置读取."""
 
-from src.logging import get_logger
+from src.log import get_logger
 
 logger = get_logger()
 

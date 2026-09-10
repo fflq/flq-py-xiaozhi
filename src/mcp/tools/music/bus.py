@@ -8,7 +8,7 @@ from __future__ import annotations
 
 from typing import TYPE_CHECKING, Any
 
-from src.logging import get_logger
+from src.log import get_logger
 
 if TYPE_CHECKING:
     from src.mcp.tools.music.music_player import MusicPlayer

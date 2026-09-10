@@ -11,7 +11,7 @@ from typing import Any
 
 from PySide6.QtCore import Property, Signal, Slot
 
-from src.logging import get_logger
+from src.log import get_logger
 from src.ui.gui.models.base_model import BaseModel
 from src.ui.gui.models.settings.audio_devices import SettingsAudioDevicesMixin
 from src.ui.gui.models.settings.camera_devices import SettingsCameraDevicesMixin

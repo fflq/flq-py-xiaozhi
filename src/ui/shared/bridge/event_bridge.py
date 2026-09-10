@@ -3,7 +3,7 @@
 from PySide6.QtCore import QObject, QTimer, Signal, Slot
 
 from src.core.event_bus import EventBus, Events
-from src.logging import get_logger
+from src.log import get_logger
 
 logger = get_logger()
 

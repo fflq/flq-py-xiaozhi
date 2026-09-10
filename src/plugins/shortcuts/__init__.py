@@ -10,7 +10,7 @@ import sys
 from typing import TYPE_CHECKING, Callable, Dict, Optional
 
 from src.constants.constants import AbortReason
-from src.logging import get_logger
+from src.log import get_logger
 from src.plugins.base import Plugin
 from src.utils.config_manager import get_config
 

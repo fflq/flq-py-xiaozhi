@@ -9,7 +9,7 @@ from typing import TYPE_CHECKING, Awaitable, Callable, Optional
 
 from src.constants.constants import ListeningMode
 from src.core.event_bus import EventBus, Events
-from src.logging import get_logger
+from src.log import get_logger
 
 if TYPE_CHECKING:
     from src.core.task_manager import TaskManager

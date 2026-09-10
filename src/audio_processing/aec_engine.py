@@ -22,7 +22,7 @@ from collections import deque
 
 import numpy as np
 
-from src.logging import get_logger
+from src.log import get_logger
 
 logger = get_logger()
 

@@ -58,7 +58,7 @@ from src.utils.config_manager import initialize_config  # noqa: E402
 
 initialize_config()
 
-from src.logging import load_logging_config, setup_logging  # noqa: E402
+from src.log import load_logging_config, setup_logging  # noqa: E402
 
 # CLI/TUI 模式禁用控制台日志输出（由界面接管）
 setup_logging(
@@ -68,7 +68,7 @@ setup_logging(
 
 from src.bootstrap.container import ServiceContainer  # noqa: E402
 from src.constants.system import SystemConstants  # noqa: E402
-from src.logging import get_logger  # noqa: E402
+from src.log import get_logger  # noqa: E402
 
 logger = get_logger()
 

@@ -4,7 +4,7 @@ from typing import TYPE_CHECKING
 
 from src.constants.constants import AbortReason, DeviceState, ListeningMode
 from src.core.event_bus import Events
-from src.logging import get_logger
+from src.log import get_logger
 
 if TYPE_CHECKING:
     from src.bootstrap.protocols import PluginCommands, PluginContext

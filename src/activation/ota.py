@@ -10,7 +10,7 @@ from typing import TYPE_CHECKING, Dict, Optional
 import aiohttp
 
 from src.constants.system import SystemConstants
-from src.logging import get_logger
+from src.log import get_logger
 
 if TYPE_CHECKING:
     from src.activation.identity import DeviceIdentity

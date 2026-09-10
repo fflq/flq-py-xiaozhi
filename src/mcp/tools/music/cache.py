@@ -6,7 +6,7 @@ import tempfile
 import time
 from pathlib import Path
 
-from src.logging import get_logger
+from src.log import get_logger
 from src.utils.resource_finder import get_music_cache_dir
 
 logger = get_logger()

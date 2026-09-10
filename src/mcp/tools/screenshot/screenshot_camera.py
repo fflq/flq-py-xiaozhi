@@ -6,7 +6,7 @@ import io
 import json
 import sys
 
-from src.logging import get_logger
+from src.log import get_logger
 from src.mcp.tools.camera.base_camera import BaseCamera
 
 logger = get_logger()

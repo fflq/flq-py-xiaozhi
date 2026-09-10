@@ -3,7 +3,7 @@
 from datetime import datetime
 
 from src.constants.system import SystemConstants
-from src.logging import get_logger
+from src.log import get_logger
 from src.ui.shared.activation import BaseActivation
 
 logger = get_logger()

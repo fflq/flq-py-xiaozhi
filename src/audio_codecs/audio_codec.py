@@ -11,7 +11,7 @@ from src.audio_codecs.audio_converter import AudioConverter
 from src.audio_codecs.opus_codec import OpusCodec, parse_opus_toc
 from src.audio_codecs.stream_manager import AudioStreamManager
 from src.constants.constants import AudioConfig
-from src.logging import get_logger
+from src.log import get_logger
 from src.utils.audio_device import AudioDeviceManager, DeviceConfig
 from src.utils.config_manager import get_config
 

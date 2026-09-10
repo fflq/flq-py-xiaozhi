@@ -2,7 +2,7 @@
 
 from src.core.event_bus import EventBus, Events
 from src.core.task_manager import TaskManager
-from src.logging import get_logger
+from src.log import get_logger
 from src.ui.shared.bridge import EventBridge
 
 logger = get_logger()

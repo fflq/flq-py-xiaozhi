@@ -11,7 +11,7 @@ from pathlib import Path
 import numpy as np
 import sounddevice as sd
 
-from src.logging import get_logger
+from src.log import get_logger
 from src.utils.resource_finder import get_app_root
 
 logger = get_logger()

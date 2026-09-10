@@ -8,7 +8,7 @@ from urllib.parse import urlparse
 import numpy as np
 
 from src.constants.constants import AudioConfig
-from src.logging import get_logger
+from src.log import get_logger
 from src.utils.resource_finder import get_ffmpeg_path, get_ffprobe_path
 
 logger = get_logger()

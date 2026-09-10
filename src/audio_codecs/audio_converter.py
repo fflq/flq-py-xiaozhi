@@ -3,7 +3,7 @@ from collections import deque
 import numpy as np
 import soxr
 
-from src.logging import get_logger
+from src.log import get_logger
 from src.utils.audio_utils import downmix_to_mono, upmix_mono_to_channels
 
 logger = get_logger()

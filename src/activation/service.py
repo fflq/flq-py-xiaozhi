@@ -10,7 +10,7 @@ from src.activation.client import ActivationHttpClient
 from src.activation.identity import DeviceIdentity
 from src.activation.ota import OtaConfigClient
 from src.activation.side_effects import announce_code, apply_code_side_effects
-from src.logging import get_logger
+from src.log import get_logger
 from src.utils.config_manager import ConfigManager, get_config
 
 logger = get_logger()

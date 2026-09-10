@@ -9,7 +9,7 @@ import os
 from typing import TYPE_CHECKING
 
 from src.audio_codecs.audio_codec import AudioCodec
-from src.logging import get_logger
+from src.log import get_logger
 from src.plugins.base import Plugin
 
 if TYPE_CHECKING:

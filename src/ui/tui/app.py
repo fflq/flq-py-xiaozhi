@@ -23,7 +23,7 @@ from textual.widgets import (
 )
 
 from src.constants.system import SystemConstants
-from src.logging import get_logger
+from src.log import get_logger
 from src.ui.tui.settings_data import (
     SETTING_SECTIONS,
     load_setting_values,

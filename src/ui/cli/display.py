@@ -15,7 +15,7 @@ from collections import deque
 from typing import Callable, Optional
 
 from src.constants.system import SystemConstants
-from src.logging import get_logger
+from src.log import get_logger
 
 logger = get_logger()
 

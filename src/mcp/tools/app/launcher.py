@@ -7,7 +7,7 @@ import asyncio
 import platform
 from typing import Any
 
-from src.logging import get_logger
+from src.log import get_logger
 
 from .utils import find_best_matching_app
 

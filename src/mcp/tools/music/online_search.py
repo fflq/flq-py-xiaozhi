@@ -8,7 +8,7 @@ from urllib.parse import quote
 
 import requests
 
-from src.logging import get_logger
+from src.log import get_logger
 
 from .config import DEFAULT_SEARCH_URL
 

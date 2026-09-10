@@ -3,7 +3,7 @@
 import sys
 from typing import TYPE_CHECKING, Optional
 
-from src.logging import get_logger
+from src.log import get_logger
 
 if TYPE_CHECKING:
     from src.core.event_bus import EventBus

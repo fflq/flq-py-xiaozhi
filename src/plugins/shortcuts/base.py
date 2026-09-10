@@ -5,7 +5,7 @@ from abc import ABC, abstractmethod
 from dataclasses import dataclass
 from typing import Callable, Dict, Optional
 
-from src.logging import get_logger
+from src.log import get_logger
 
 logger = get_logger()
 

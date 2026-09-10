@@ -12,7 +12,7 @@ import time
 import paho.mqtt.client as mqtt
 
 from src.constants.constants import AudioConfig
-from src.logging import get_logger
+from src.log import get_logger
 from src.protocols.mqtt_udp import MqttUdpChannel
 from src.protocols.protocol import Protocol
 from src.utils.config_manager import get_config

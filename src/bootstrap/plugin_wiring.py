@@ -7,7 +7,7 @@ from __future__ import annotations
 
 from typing import TYPE_CHECKING
 
-from src.logging import get_logger
+from src.log import get_logger
 
 if TYPE_CHECKING:
     from src.bootstrap.container import ServiceContainer

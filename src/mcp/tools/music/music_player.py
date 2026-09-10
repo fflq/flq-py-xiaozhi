@@ -13,7 +13,7 @@ import time
 from pathlib import Path
 
 from src.audio_codecs.music_decoder import MusicDecoder
-from src.logging import get_logger
+from src.log import get_logger
 
 from .bus import MusicEventBridge
 from .cache import MusicCache

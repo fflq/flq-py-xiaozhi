@@ -7,7 +7,7 @@ import asyncio
 import json
 from typing import Any
 
-from src.logging import get_logger
+from src.log import get_logger
 
 from .process_manager import kill_application_by_name
 from .process_manager import list_running_applications as _list_apps
