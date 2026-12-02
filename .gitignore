@@ -45,3 +45,6 @@ py-xiaozhi/
 
 # 项目分析报告（本地查看）
 reports/
+.history/
+.ntk/
+.omo/

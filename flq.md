@@ -47,11 +47,11 @@ uv run python main.py --mode cli
 
 相关环境变量：
 
-| 变量 | 作用 |
-| --- | --- |
-| `XIAOZHI_DISABLE_AUDIO=1` | 完全跳过音频插件；没有麦克风/扬声器时用这个 |
+| 变量                       | 作用                                            |
+| -------------------------- | ----------------------------------------------- |
+| `XIAOZHI_DISABLE_AUDIO=1`  | 完全跳过音频插件；没有麦克风/扬声器时用这个     |
 | `XIAOZHI_DEGRADED_AUDIO=1` | 仍尝试初始化音频；失败后降级继续（UI/设置可用） |
-| 都不设（默认） | 音频初始化失败 → 退出 1 |
+| 都不设（默认）             | 音频初始化失败 → 退出 1                         |
 
 ## 3. 启动本地 server
 
@@ -101,11 +101,11 @@ C:\Users\USTC\AppData\Local\py-xiaozhi\py-xiaozhi\config\config.json
 
 需要关注的字段都在 `SYSTEM_OPTIONS.NETWORK`：
 
-| 字段 | 示例（本机 server） | 说明 |
-| --- | --- | --- |
-| `OTA_VERSION_URL` | `http://127.0.0.1:8003/xiaozhi/ota/` | 启动时必读；必须是可达地址 |
-| `WEBSOCKET_URL` | `ws://<server-ip>:8000/xiaozhi/v1/` | 实际连接的 WS；每次启动会被 OTA 返回值覆盖 |
-| `WEBSOCKET_ACCESS_TOKEN` | `test-token` | server 开启认证时填真实 token |
+| 字段                     | 示例（本机 server）                  | 说明                                       |
+| ------------------------ | ------------------------------------ | ------------------------------------------ |
+| `OTA_VERSION_URL`        | `http://127.0.0.1:8003/xiaozhi/ota/` | 启动时必读；必须是可达地址                 |
+| `WEBSOCKET_URL`          | `ws://<server-ip>:8000/xiaozhi/v1/`  | 实际连接的 WS；每次启动会被 OTA 返回值覆盖 |
+| `WEBSOCKET_ACCESS_TOKEN` | `test-token`                         | server 开启认证时填真实 token              |
 
 ```json
 {
@@ -146,3 +146,10 @@ CLI/TUI 模式禁用了控制台日志（由界面接管），启动异常以文
 - **`sounddevice.PortAudioError: ... WdmSyncIoctl ... GLE = 0x48F`**：没有可用麦克风，或蓝牙设备在 Windows 里是失效/未连接的 AudioEndpoint。纯文字用 `XIAOZHI_DISABLE_AUDIO=1`；接麦克风后则检查 Windows 声音设置。
 - **蓝牙耳机 TTS 没声音 / Output 列表没有蓝牙设备**：见 `notes/首次调通记录.md` 第 4 节，已记录配置绕行方式。
 - **改完配置不生效**：确认改的是 `%LOCALAPPDATA%` 下的用户配置，不是仓库里的示例；改完重启进程。
+
+## flq
+
+配置在C:\Users\USTC\AppData\Local\py-xiaozhi\py-xiaozhi\config\config.json
+
+1. 如果出现连接官方的设备激活码，则需要把ota和ws地址改成本地xiaozhi-server提供的地址。
+2. 如果audio不播放，不要走gui的参数设置，没用。直接改json配置，把输入设备复制到输出设备即可。
